@@ -13,3 +13,10 @@ Siempre teniendo como meta que sea innovador y diferenciador con respecto al mer
 Te solicitamos notificar a todos los integrantes del equipo y subir este documento junto con el IEEE830 en la rama main creando una carpeta “Documentación” y asi iniciar con el SPRINT 0.
 
 Saludos cordiales. 
+
+## Funciones principales de la web
+* Login 
+* Adoptar animal (los usuarios pueden ver los datos de los animales a adoptar)
+* Seguimiento de animales rescatados(fotos, videos)
+* Solicitar veterinarios
+* Donaciones para albergues(alimentos, mantas, cuchas, etc), mientras esperan en adopción.
