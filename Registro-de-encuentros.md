@@ -5,3 +5,7 @@ El scrum Master explico como las funciones de la pagina para que nos pusiéramos
 
 **Scrum Daily**
 fecha:28/09/2022 Hablamos sobre si alguno había tenido problemas con las issues para solucionarlos juntos y se hablo sobre lo que cada uno había hecho .Un compañero dijo que habia tenido problemas para subir los su issue. Además se hablo sobre las historias de usuario, se habilito un archivo en el que vamos a ir haciendo entre todos vamos a ir aportando ideas. Vimos una fecha probable para hacer el video, y quedamos de acuerdo para la próxima reunión. También el scrum master aviso que compartiría un archivo en el que vamos a ir haciendo el mapa del sitio.
+
+**Scrum Daily**
+fecha:29/09/2022
+Hablamos entre el equipo de que hicieron y que harán los próximos días, entre todos quedamos de acuerdo en continuar haciendo las US y TK, se resolvio un problema con un compañero que tenia problemas para usar el board de kanban. Se avanzo un poco con las US y TK, ademas hablamos sobre los issues que aun  faltan hacer. Finalmente se estableció fecha para el Scrum Retrospective y el Scrum Review.
