@@ -10,7 +10,7 @@ fecha:28/09/2022 Hablamos sobre si alguno había tenido problemas con las issues
 fecha:29/09/2022
 Hablamos entre el equipo de que hicieron y que harán los próximos días, entre todos quedamos de acuerdo en continuar haciendo las US y TK, se resolvio un problema con un compañero que tenia problemas para usar el board de kanban. Se avanzo un poco con las US y TK, ademas hablamos sobre los issues que aun  faltan hacer. Finalmente se estableció fecha para el Scrum Retrospective y el Scrum Review.
 
-# Retrospective:
+# Retrospective [1]:
 ### **¿Qué salió bien?**
 Hicimos varios daily meets (3) solucionando dudas importantes entre compañeros a la que asistieron la mayoría de los integrantes. Solucionamos problemas y distribuimos tareas efectivamente. No hubo ningún problema de comunicación entre los integrantes activos.
 Buena retroalimentación y disponibilidad mediante el grupo de WhatsApp resolviendo cuestiones de tiempo y dudas más puntuales.
