@@ -3,6 +3,8 @@ Bienvenidos a la wiki de Proyecto_FullStack_ISPC
 
 .
 
-Documentación]------------------------------------------------------->
+.
 
-Registro de encuentros]---------------------------------------------->
+# [Documentación]------------------------------------------------------->
+
+# [Registro de encuentros]---------------------------------------------->
