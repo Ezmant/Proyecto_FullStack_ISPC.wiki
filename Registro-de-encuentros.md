@@ -1,4 +1,4 @@
-# Registro
+# Sprint 0
 ### **Scrum planning**
 fecha: 26/09/2022  Hicimos la primer reunión, para coordinar como nos vamos a organizar esta semana. La reunión duro 20 min. El scrum mater nos presento las issues para realizar en estos días. Cada uno se va a signar una issue. En el transcurso de esta semana: cada uno clonara el repo, luego editaremos el archivo de los requerimientos y luego nos vamos a ir turnando para ir subiendo el archivo al repositorio.
 El scrum Master explico como las funciones de la pagina para que nos pusiéramos de acuerdo y habláramos al respecto.
@@ -10,7 +10,7 @@ fecha:28/09/2022 Hablamos sobre si alguno había tenido problemas con las issues
 fecha:29/09/2022
 Hablamos entre el equipo de que hicieron y que harán los próximos días, entre todos quedamos de acuerdo en continuar haciendo las US y TK, se resolvio un problema con un compañero que tenia problemas para usar el board de kanban. Se avanzo un poco con las US y TK, ademas hablamos sobre los issues que aun  faltan hacer. Finalmente se estableció fecha para el Scrum Retrospective y el Scrum Review.
 
-# Retrospectiva [1]:
+## **Scrum Retrospective**
 ### **¿Qué salió bien?**
 Hicimos varios daily meets (3) solucionando dudas importantes entre compañeros a la que asistieron la mayoría de los integrantes. Solucionamos problemas y distribuimos tareas efectivamente. No hubo ningún problema de comunicación entre los integrantes activos.
 Buena retroalimentación y disponibilidad mediante el grupo de WhatsApp resolviendo cuestiones de tiempo y dudas más puntuales.
@@ -21,3 +21,10 @@ Por temas personales de cada uno, ahora contamos con menos integrantes, cosa que
 A sabiendas de quiénes somos los integrantes restantes y activos será más fácil organizar menos personas en menor tiempo, dando resultado a una mayor efectividad y rapidez al momento de distribuir labores y debatir inconvenientes.
 Seguir con las daily meets y así tener un avance contínuo que incluya a todo el grupo y sus horarios disponibles.
 Fijar fechas límite para determinadas tareas y así organizar mejor el trabajo grupal.
+
+***
+
+# Sprint 1
+### **Scrum planning**
+
+### **Scrum Daily**
