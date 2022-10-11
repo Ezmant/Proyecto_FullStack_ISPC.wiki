@@ -26,7 +26,7 @@ Fijar fechas límite para determinadas tareas y así organizar mejor el trabajo 
 
 # Sprint 1
 ### **Scrum planning** 
-Fecha 05-10-22: Distribuimos todas tareas/issues, volvimos a explicar las consignas. 
+Fecha 05/10/22: Distribuimos todas tareas/issues, volvimos a explicar las consignas. 
 Decidimos hacer las ramas para el proyecto para evitar conflictos.
 (Nombre de cada uno y commit con el cambio/issue realizado)
 Reexplicamos las consignas para aclarar dudas
