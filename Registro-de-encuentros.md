@@ -32,3 +32,15 @@ Decidimos hacer las ramas para el proyecto para evitar conflictos.
 Reexplicamos las consignas para aclarar dudas
 
 ### **Scrum Daily**
+Fecha:12/10/2022
+En la reunión hablamos sobre las tareas que se hicieron y si alguno tuvo problemas para desarrollarlas, se mostró el template con una guia para que sea maquetado acorde a nuestro proyecto.
+
+### **Scrum Daily**
+Fecha:15/10/2022
+Ademas de las tipicas preguntas del scrum daily, se mostro un avance del modelo entidad relacion y relacional, entre todos nos parecio correcto el planteamiento que se hizo al diagramarlo, tambien hablamos sobre el MVC, de como hacerlo y llevarlo a cabo
+
+### **Scrum Daily**
+Fecha:16/10/2022
+Hablamos sobre el MVC y de algunas cosas que faltan por hacer del front.
+
+## **Scrum Retrospective**
