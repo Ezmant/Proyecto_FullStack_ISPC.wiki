@@ -44,3 +44,15 @@ Fecha:16/10/2022
 Hablamos sobre el MVC y de algunas cosas que faltan por hacer del front.
 
 ## **Scrum Retrospective**
+### **¿Qué salió bien?**
+Hicimos varios daily meets (3) solucionando dudas bastantes importantes entre compañeros a la que asistieron la mayoría de los integrantes. Logramos distribuirnos bien las tareas. Hubo comunicación entre todos.
+División entre grupos pequeños para realizar ciertas tareas.
+Buena retroalimentación y disponibilidad mediante el grupo de WhatsApp y algunos meets resolviendo cuestiones de tiempo y dudas más puntuales.
+### **¿Què podemos mejorar?**
+Mejorar la rapidez al momento de realizar las partes asignadas de cada integrante para prevenir problemas de tiempo, mejorar la distribución de tareas asignandoles las mas importantes a los miembros que puedan resolverlas rápidamente.
+Planificar reuniones con mas detalles.
+### **Plan de acción**
+Vamos a seguir con las daily meets y así tener un avance contínuo que incluya a todo el grupo y sus horarios disponibles.
+Estudiar bien lo que se debe hacer antes del Scrum Planning.
+Avisar entre los canales de comunicación del grupo sobre las demoras de tareas.
+Fijar fechas límite para determinadas tareas y así organizar mejor el trabajo grupal.
