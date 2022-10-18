@@ -20,3 +20,7 @@ Saludos cordiales.
 * Seguimiento de animales rescatados(fotos, videos)
 * Solicitar veterinarios
 * Donaciones para albergues(alimentos, mantas, cuchas, etc), mientras esperan en adopción.
+
+## Tecnologías
+Para el front utilizaremos HTML5, CSS3, Bootstrap y Javascript
+En el back utilizaremos tanto mySQL como Pyhton para llevar a cabo el CRUD, debido a que estas son las tecnologías que se nos enseño en la cursada, también vemos la posibilidad de agregar algun framework como django si el tiempo nos permite.
