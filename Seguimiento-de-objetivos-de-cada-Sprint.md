@@ -5,6 +5,6 @@
 4. 
 
 # Sprint 1
-1. Estructura HTML, semántica y estilos CSS, bootstrap, navegabilidad, responsive. - **_En progreso_**
-2. Modelado de base de datos ER y Modelo relacional. - **_Hecho_**
-3. Abstracción y Modularización en MVC. - **_En progreso_**
+1. Estructura HTML, semántica y estilos CSS, bootstrap, navegabilidad, responsive. - **_Hecho_**
+2. Modelado de base de datos ER, Modelo relacional y diagrama de clases. - **_Hecho_**
+3. Abstracción y Modularización en MVC. - **_Hecho_**
