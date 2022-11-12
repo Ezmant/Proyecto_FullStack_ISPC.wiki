@@ -24,3 +24,10 @@ Saludos cordiales.
 ## Tecnologías
 Para el front utilizaremos HTML5, CSS3, Bootstrap y Javascript
 En el back utilizaremos tanto mySQL como Pyhton para llevar a cabo el CRUD, debido a que estas son las tecnologías que se nos enseño en la cursada, también vemos la posibilidad de agregar algun framework como django si el tiempo nos permite.
+
+## CRUD
+* Se agregaron 3 paginas nuevas(`agregarAnimales.html`, `actualizarAnimales.html` y `editarAdopcion.html`) para representar la view a modo de ejemplo del crud.
+
+*Se realizao el crud tomando el caso de uso de adoptar animales, el codigo estara en los archivos: `animalModel.py` y `animalController.py`
+ACLARACIÓN: Se decidió que la interaccion se haga por el `animalController.py` ya que para este sprint no se realiza la conexion con el Frontend.
+Para ejecutar el Crud se debe abrir el archivo `animalController.py`, se recomienda ejecutarlo desde el IDE que nos provee la instalacion de python y tener instalado MysqlConnector.
