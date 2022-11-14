@@ -56,3 +56,64 @@ Vamos a seguir con las daily meets y así tener un avance contínuo que incluya 
 Estudiar bien lo que se debe hacer antes del Scrum Planning.
 Avisar entre los canales de comunicación del grupo sobre las demoras de tareas.
 Fijar fechas límite para determinadas tareas y así organizar mejor el trabajo grupal.
+
+
+## **Scrum Review**
+## Para hacer este Review nos basamos en la devolución de nuestra tutora.
+* Se logró completar la mayoría de objetivos con éxito(LOGRADO).
+* Se sumaron algunas correcciones importantes: 
+   * Página de `index.html` y `nosotros.html` sin funcionar(EN PROCESO).
+   * Se dijo que ninguna página era responsiva(EN PROCESO), esto es erroneo, la mayoria de las paginas estan adaptadas a mobile, las unicas excepciones son las paginas de `adopcion`, `petFriendly` y un `formulario`.
+   * Se agregaron otras correcciones como el icono de la pagina y errores menores en sintaxis.
+* En el Sprint 2 se corregiran las observaciones de la tutora.
+
+
+# Sprint 2
+### **Scrum planning** 
+Fecha 24/10/22:
+* Se explicó los objetivos del Sprint
+* Se planifico cómo hacer el CRUD
+* Mejoramos el Diagrama de clases y avanzamos con el modelo de casos de uso.
+* Nos repartimos las tareas.
+* Planificamos los tiempos para realizar cada tarea.
+* Escogimos el Hosting y dominio tanto para wordpress como para la Web de Animales.
+
+### **Scrum Daily**
+Fecha:30/10/2022
+En la reunión hablamos sobre las tareas que se hicieron y si alguno tuvo problemas para desarrollarlas,
+se mostraron algunos avances del diagrama de casos de uso.
+
+
+### **Scrum Daily**
+Fecha:01/11/2022
+* Se discutio sobre las devoluciones de los anteriores sprint y nos dividimos las tareas para corregirlas.
+* Se explico un poco algunas tareas que se dificultaban.
+* Avanzamós con WordPress
+### **Scrum Daily**
+Fecha:05/11/2022
+Se avanzo con algo de JavaScript, algunos compañeros tenian complicaciones con los avances y se brindó ayuda a dichos compañeros.
+
+### **Scrum Daily**
+Fecha:08/11/2022
+* Se avanzo con el CRUD y modificamos algunas cosas
+* Se escogió el
+
+### **Scrum Daily**
+Fecha:12/11/2022
+* Se discutió sobre algunas demoras con las tareas.
+* Se vió que quedaba por hacer para terminarlo.
+* Se pausó el avance con Wordpress debido a la nueva fecha(20/11/22) que nos brindó el profesor de SGC para entregar el sitio de wordpress completo.
+* Se pactó el horario para hacer la reunion de cierre de sprint para explicar qué se hizo en todo el proyecto. 
+
+## **Scrum Retrospective**
+### **¿Qué salió bien?**
+Se hicieron bastantes reuniones, se resolvieron las dudas de la mayoria del equipo, hubo más comunicación que en los sprints anteriores.
+Se aplicó una buena planificación al inicio del sprint.
+### **¿Què podemos mejorar?**
+Podemos mejorar el tiempo de entrega de las tareas para tener menos atrasos. 
+### **Plan de acción**
+* Continuar con al menos la misma o mayor cantidad de reuniones.
+* Planificar de manera mas detallada especificando lo que cada integrante debe hacer y cómo hacerlo.
+
+
+
