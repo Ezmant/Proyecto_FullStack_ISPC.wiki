@@ -6,6 +6,7 @@
 * En este apartado se explica el desarrollo del CRUD:
 [https://github.com/Ezmant/Proyecto_FullStack_ISPC/wiki/Documentaci%C3%B3n#crud](https://github.com/Ezmant/Proyecto_FullStack_ISPC/wiki/Documentaci%C3%B3n#crud)
 
-[Documentación]--------------------------------------------------->
+[Documentación](https://github.com/Ezmant/Proyecto_FullStack_ISPC/wiki/Documentaci%C3%B3n)--------------------------------------------------->
 
-[Registro de encuentros]------------------------------------------->
+[Registro de encuentros](https://github.com/Ezmant/Proyecto_FullStack_ISPC/wiki/Seguimiento-de-objetivos-de-cada-Sprint)------------------------------------------->
+
