@@ -115,5 +115,8 @@ Podemos mejorar el tiempo de entrega de las tareas para tener menos atrasos.
 * Continuar con al menos la misma o mayor cantidad de reuniones.
 * Planificar de manera mas detallada especificando lo que cada integrante debe hacer y cómo hacerlo.
 
+## **Link Video final Sprint: https://youtu.be/nTVybTUnxjo**
+
+
 
 
