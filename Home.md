@@ -3,6 +3,9 @@
 **Importante, leer**
 Link para ver el sitio: [https://ezmant.github.io/Proyecto_FullStack_ISPC/Vistas/index.html](https://ezmant.github.io/Proyecto_FullStack_ISPC/Vistas/index.html)
 
+Link de Wordpress:[https://ark-soft-solutions.com/2022/11/10/web-de-animales/](https://ark-soft-solutions.com/2022/11/10/web-de-animales/)
+Dado las consignas del profesor de SGC, creamos una sección de Experiencia laboral en la cual se encuentra la pagina donde explica de qué trata nuestro proyecto "Web Animales"
+
 Link Video final Sprint:
 https://youtu.be/nTVybTUnxjo
 
