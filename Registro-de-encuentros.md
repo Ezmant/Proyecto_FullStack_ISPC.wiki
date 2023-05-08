@@ -28,7 +28,7 @@ Fecha: 26/04/2023  Hicimos la primer reunión, para coordinar como nos vamos a o
 Fecha:01/05/2023 Se hizo una reunión para ver quienes fueron los integrantes que fueron avanzando y se explico un poco de angular.
 
 ### **Scrum Daily**
-Fecha:02/05/2023
+Fecha:03/05/2023
 Hablamos entre el equipo de que hicieron y que harán en lo que queda del sprint, se resolvieron algunos problemas tecnicos que le surgieron a algunos compañeros.
 
 ## **Scrum Retrospective**
