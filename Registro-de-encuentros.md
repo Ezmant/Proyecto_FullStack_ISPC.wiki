@@ -40,3 +40,26 @@ Mejorar la distribucion de tareas por el nivel de conocimiento y tiempo de cada 
 ### **Plan de acción**
 Planear las reuniones en horarios en el que todos puedan conectarse. Dedicarle más tiempo a la lectura del contenido para asi evitar problemas y discutir lo que no se entienda en las reuniones. Evaluar el estado actual del equipo para ver quienes continuan o abandonan. Establecer una mejor estrategia para realizar el merge de manera eficiente.
 
+
+# Sprint 2
+### **Scrum planning**
+Fecha: 14/05/2023  Nos juntamos para planificar que hacer y resolver dudas. Se decidio dejar unos dias de estudio y nos distribuimos las issues de este sprint.
+
+### **Scrum Daily**
+Fecha:16/05/2023 Se hizo una reunión para ver quienes fueron los integrantes que fueron avanzando y se explico un poco de angular y back.
+
+### **Scrum Daily**
+Fecha:18/05/2023
+Hablamos y se explico como realizar la parte del front paso a paso ya que algunos compañeros no comprendian todavia.
+
+### **Scrum Daily**
+Fecha:20/05/2023
+Hablamos sobre lo que se hizo en el front y lo que se hara en el back.
+
+## **Scrum Retrospective**
+### **¿Qué salió bien?**
+Hubo buena disposicion por parte de algunos compañeros para aclarar dudas a los mas novatos o compañeros que no comprendian qué y como realizar las issues.
+### **¿Què podemos mejorar?**
+Hacer reuniones más seguidas y con antelación, planificar más las reuniones para que sean más productivas
+Planear las reuniones en horarios en el que todos puedan conectarse. Hacer un conteo sobre los integrantes más activos para redistribuir mejor las tareas.
+
