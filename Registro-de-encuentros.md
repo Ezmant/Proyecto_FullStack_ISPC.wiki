@@ -88,3 +88,24 @@ Aumentar la cantidad de reuniones y mejorar la calidad de ellas, aumentar el tie
 ### **Plan de acción**
 Establecer pequeños objetivos por semana para poder sobrellevar las rubricas de los sprint sin tener los tiempos apretados. Consultar temas por el foro.
 Tratar de establecer un horario fijo para las reuniones.
+
+# Sprint 4
+### **Scrum planning**
+Fecha: 07/06/2023  Hablamos sobre como abordar este sprint y esperamos por material nuevo para poder iniciar el trabajod del back, mientras tanto se asignaron tareas para el front y sobre los integrantes inactivos.
+
+### **Scrum Daily**
+Fecha:11/06/2023 Se hablo sobre problemas con algunas ramas.
+
+### **Scrum Daily**
+Fecha:14/06/2023
+Se hablo de varios problemas relacionados a las tareas
+
+
+## **Scrum Retrospective**
+### **¿Qué salió bien?**
+La mayoria de los integrantes completaron las tareas asignadas.
+### **¿Què podemos mejorar?**
+Aumentar la cantidad de reuniones y mejorar la calidad de ellas, aumentar el tiempo de estudio y gestionar mejor el tiempo.
+### **Plan de acción**
+Establecer pequeños objetivos por semana para poder sobrellevar las rubricas de los sprint sin tener los tiempos apretados. Consultar temas por el foro.
+Tratar de establecer un horario fijo para las reuniones.
